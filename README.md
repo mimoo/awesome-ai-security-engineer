@@ -123,6 +123,7 @@ Deterministic analyzers that agents run to confirm or extend what they find.
 - [Semgrep](https://semgrep.dev/) - Fast, pattern-based, multi-language static analysis.
 - [Slither](https://github.com/crytic/slither) - The reference static analyzer for Solidity.
 - [Wake](https://github.com/Ackee-Blockchain/wake) - Python framework combining static analysis, fuzzing, and a language server for Solidity.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local-first AI agent quality gate: staged-diff secret scanning, destructive-command safety checks, mutation testing, flaky-test detection; blocks a merge when the gate fails. Install: `npx soloknuckle check`.
 
 ## Reading
 
