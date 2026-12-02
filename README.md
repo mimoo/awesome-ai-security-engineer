@@ -85,6 +85,7 @@ Security agents announced by frontier AI labs.
 - [Hound](https://github.com/scabench-org/hound) - Language-agnostic auditor that builds and refines knowledge graphs of the system for deep, iterative reasoning.
 - [Mantis](https://github.com/google/mantis) - Google's modular toolkit that drives coding agents to find, reproduce, and patch vulnerabilities.
 - [open·kritt](https://github.com/Kritt-ai/open-kritt) - Self-hosted platform for chaining security-research prompts into workflows across model providers.
+- [Ultrafuzz](https://github.com/monad-developers/ultrafuzz) - Monad Foundation's orchestrator that runs specialized agents to write fuzz tests and hunt for threats in smart contracts, then compiles the findings into a report.
 
 ## Agent Skills
 
