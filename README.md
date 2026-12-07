@@ -38,6 +38,7 @@ Products that connect to your repositories and audit the code continuously.
 - [V12](https://v12.sh/) - Autonomous vulnerability discovery and exploit research from the founders of Zellic.
 - [Winfunc](https://winfunc.com/) - Source-to-sink analysis with executable proofs of concept, per-PR scans, and patches delivered as pull requests.
 - [ZeroPath](https://zeropath.com/) - AI-native AppSec covering code, dependencies, secrets, and infrastructure configuration, with exploitability validation and automatic patches.
+- [VibeAudit](https://vibeaudit.sh/) — Pre-launch security audit for AI-built apps: reads the whole repo and returns findings with file:line and a paste-ready fix prompt each. Free quick scan.
 
 ## Cryptography and Zero-Knowledge
 
