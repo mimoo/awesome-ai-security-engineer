@@ -120,6 +120,7 @@ Deterministic analyzers that agents run to confirm or extend what they find.
 
 - [Aderyn](https://github.com/Cyfrin/aderyn) - Rust-based Solidity static analyzer.
 - [CodeQL](https://codeql.github.com/) - Query-based semantic code analysis behind GitHub code scanning.
+- [QuorumProof](https://quorumproof.com/docs/) - Deterministic zero-LLM Streamable HTTP MCP server (`https://quorumproof.com/mcp`) and MIT offline SHA-256/Ed25519 evidence verifier CLI for live domain DNS/DMARC/SPF/CAA/DNSSEC posture checks.
 - [Semgrep](https://semgrep.dev/) - Fast, pattern-based, multi-language static analysis.
 - [Slither](https://github.com/crytic/slither) - The reference static analyzer for Solidity.
 - [Wake](https://github.com/Ackee-Blockchain/wake) - Python framework combining static analysis, fuzzing, and a language server for Solidity.
